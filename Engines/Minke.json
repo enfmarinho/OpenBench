@@ -1,6 +1,6 @@
 {
     "private" : false,
-    "nps"     : 1200000,
+    "nps"     : 720000,
     "source"  : "https://github.com/enfmarinho/Minke",
 
     "build" : {
@@ -11,7 +11,6 @@
     },
 
     "test_presets" : {
-
         "default" : {
             "base_branch"     : "main",
             "book_name"       : "UHO_Lichess_4852_v1.epd",
@@ -23,7 +22,7 @@
 
         "VSTC" : {
             "both_options"      : "Threads=1 Hash=16",
-            "both_time_control" : "2.0+0.01",
+            "both_time_control" : "4.0+0.04",
             "workload_size"     : 32
         },
 
@@ -89,7 +88,6 @@
     },
 
     "tune_presets" : {
-
         "default" : {
             "book_name" : "UHO_Lichess_4852_v1.epd",
             "win_adj"   : "movecount=5 score=1200",
@@ -108,16 +106,5 @@
     },
 
     "datagen_presets" : {
-
-        "default" : {
-            "win_adj"       : "None",
-            "draw_adj"      : "None",
-            "workload_size" : 128
-        },
-
-        "5ksn" : {
-            "both_options"      : "Threads=1 Hash=16",
-            "both_time_control" : "N=5000"
-        }
     }
 }
